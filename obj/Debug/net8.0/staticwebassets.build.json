@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "Hash": "uhKW/kDbCZSp9iePVHf8cL8AZ7156cZ+vClaG2uH1MY=",
+  "Source": "EncryptionApp",
+  "BasePath": "_content/EncryptionApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "EncryptionApp\\wwwroot",
+      "Source": "EncryptionApp",
+      "ContentRoot": "C:\\EncryptionApp\\wwwroot\\",
+      "BasePath": "_content/EncryptionApp",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\EncryptionApp\\wwwroot\\app.js",
+      "SourceId": "EncryptionApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\EncryptionApp\\wwwroot\\",
+      "BasePath": "_content/EncryptionApp",
+      "RelativePath": "app#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9nm2n48iyb",
+      "Integrity": "2xkPmyVYl0XNOe8H5cjqgVaH7wcMJfmx01LY2NQDWSs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\app.js"
+    },
+    {
+      "Identity": "C:\\EncryptionApp\\wwwroot\\index.html",
+      "SourceId": "EncryptionApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\EncryptionApp\\wwwroot\\",
+      "BasePath": "_content/EncryptionApp",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "971aajowfd",
+      "Integrity": "lRpWTweH9+Nt/Y4Ejy27vzjOH6A1dvT++sD3dPq/Bdk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\EncryptionApp\\wwwroot\\styles.css",
+      "SourceId": "EncryptionApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\EncryptionApp\\wwwroot\\",
+      "BasePath": "_content/EncryptionApp",
+      "RelativePath": "styles#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "psod9fhhcr",
+      "Integrity": "yVOKay+QbIYO6VGWpvf/YZYNu+42biNsrhGFuOfNtS8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\styles.css"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "app.9nm2n48iyb.js",
+      "AssetFile": "C:\\EncryptionApp\\wwwroot\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14314"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2xkPmyVYl0XNOe8H5cjqgVaH7wcMJfmx01LY2NQDWSs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Feb 2026 05:39:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9nm2n48iyb"
+        },
+        {
+          "Name": "label",
+          "Value": "app.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2xkPmyVYl0XNOe8H5cjqgVaH7wcMJfmx01LY2NQDWSs="
+        }
+      ]
+    },
+    {
+      "Route": "app.js",
+      "AssetFile": "C:\\EncryptionApp\\wwwroot\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14314"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2xkPmyVYl0XNOe8H5cjqgVaH7wcMJfmx01LY2NQDWSs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Feb 2026 05:39:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2xkPmyVYl0XNOe8H5cjqgVaH7wcMJfmx01LY2NQDWSs="
+        }
+      ]
+    },
+    {
+      "Route": "index.971aajowfd.html",
+      "AssetFile": "C:\\EncryptionApp\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6354"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lRpWTweH9+Nt/Y4Ejy27vzjOH6A1dvT++sD3dPq/Bdk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Feb 2026 04:17:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "971aajowfd"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lRpWTweH9+Nt/Y4Ejy27vzjOH6A1dvT++sD3dPq/Bdk="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\EncryptionApp\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6354"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lRpWTweH9+Nt/Y4Ejy27vzjOH6A1dvT++sD3dPq/Bdk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Feb 2026 04:17:51 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lRpWTweH9+Nt/Y4Ejy27vzjOH6A1dvT++sD3dPq/Bdk="
+        }
+      ]
+    },
+    {
+      "Route": "styles.css",
+      "AssetFile": "C:\\EncryptionApp\\wwwroot\\styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5599"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yVOKay+QbIYO6VGWpvf/YZYNu+42biNsrhGFuOfNtS8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Feb 2026 05:39:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-yVOKay+QbIYO6VGWpvf/YZYNu+42biNsrhGFuOfNtS8="
+        }
+      ]
+    },
+    {
+      "Route": "styles.psod9fhhcr.css",
+      "AssetFile": "C:\\EncryptionApp\\wwwroot\\styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5599"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"yVOKay+QbIYO6VGWpvf/YZYNu+42biNsrhGFuOfNtS8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 14 Feb 2026 05:39:55 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "psod9fhhcr"
+        },
+        {
+          "Name": "label",
+          "Value": "styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-yVOKay+QbIYO6VGWpvf/YZYNu+42biNsrhGFuOfNtS8="
+        }
+      ]
+    }
+  ]
+}

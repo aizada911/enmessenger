@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зашифрованный Мессенджер</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Зашифрованный Мессенджер</h1>
+            <p class="subtitle">AES-256 шифрование</p>
+        </header>
+
+        <!-- Экран входа/регистрации -->
+        <div id="authScreen" class="screen active">
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <button class="tab-btn active" data-tab="login">Вход</button>
+                    <button class="tab-btn" data-tab="register">Регистрация</button>
+                </div>
+
+                <!-- Форма входа -->
+                <div id="loginForm" class="auth-form active">
+                    <h2>Вход в систему</h2>
+                    <div class="form-group">
+                        <label for="loginUsername">Имя пользователя</label>
+                        <input type="text" id="loginUsername" placeholder="Введите имя пользователя" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Пароль</label>
+                        <input type="password" id="loginPassword" placeholder="Введите пароль" required>
+                    </div>
+                    <button class="btn btn-primary" onclick="handleLogin()">Войти</button>
+                    <div id="loginError" class="error-message"></div>
+                </div>
+
+                <!-- Форма регистрации -->
+                <div id="registerForm" class="auth-form">
+                    <h2>Регистрация</h2>
+                    <div class="form-group">
+                        <label for="registerUsername">Имя пользователя</label>
+                        <input type="text" id="registerUsername" placeholder="Введите имя пользователя" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPassword">Пароль</label>
+                        <input type="password" id="registerPassword" placeholder="Введите пароль" required>
+                    </div>
+                    <button class="btn btn-primary" onclick="handleRegister()">Зарегистрироваться</button>
+                    <div id="registerError" class="error-message"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Основной экран мессенджера -->
+        <div id="messengerScreen" class="screen">
+            <div class="messenger-header">
+                <div class="user-info">
+                    <span id="currentUsername"></span>
+                    <button class="btn btn-secondary btn-sm" onclick="handleLogout()">Выйти</button>
+                </div>
+            </div>
+
+            <div class="messenger-layout">
+                <!-- Боковая панель -->
+                <aside class="sidebar">
+                    <div class="sidebar-section">
+                        <h3>Меню</h3>
+                        <button class="menu-btn active" onclick="showSection('send')">
+                            📤 Отправить сообщение
+                        </button>
+                        <button class="menu-btn" onclick="showSection('incoming')">
+                            📥 Входящие <span id="incomingCount" class="badge"></span>
+                        </button>
+                        <button class="menu-btn" onclick="showSection('outgoing')">
+                            📤 Исходящие
+                        </button>
+                    </div>
+                </aside>
+
+                <!-- Основная область -->
+                <main class="main-content">
+                    <!-- Отправка сообщения -->
+                    <div id="sendSection" class="content-section active">
+                        <h2>Отправить сообщение</h2>
+                        <div class="form-group">
+                            <label for="recipient">Получатель</label>
+                            <input type="text" id="recipient" placeholder="Введите имя получателя" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="messageContent">Сообщение</label>
+                            <textarea id="messageContent" rows="6" placeholder="Введите ваше сообщение..." required></textarea>
+                        </div>
+                        <button class="btn btn-primary" onclick="handleSendMessage()">Отправить</button>
+                        <div id="sendError" class="error-message"></div>
+                        <div id="sendSuccess" class="success-message"></div>
+                    </div>
+
+                    <!-- Входящие сообщения -->
+                    <div id="incomingSection" class="content-section">
+                        <h2>Входящие сообщения</h2>
+                        <button class="btn btn-secondary" onclick="loadIncomingMessages()">Обновить</button>
+                        <div id="incomingMessages" class="messages-list"></div>
+                    </div>
+
+                    <!-- Исходящие сообщения -->
+                    <div id="outgoingSection" class="content-section">
+                        <h2>Исходящие сообщения</h2>
+                        <button class="btn btn-secondary" onclick="loadOutgoingMessages()">Обновить</button>
+                        <div id="outgoingMessages" class="messages-list"></div>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

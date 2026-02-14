@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- По умолчанию запускается веб-приложение мессенджера (WebProgram.cs) -->
+    <!-- Для запуска консольного мессенджера: измените StartupObject на EncryptionApp.MessengerProgram -->
+    <!-- Для запуска оригинальной программы: закомментируйте StartupObject и переименуйте DemoMain в Main в Program.cs -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Npgsql" Version="8.0.3" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+
+</Project>
+

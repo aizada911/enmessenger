@@ -1,0 +1,40 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/EncryptionApp/app.9nm2n48iyb.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\app.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9nm2n48iyb"},{"Name":"integrity","Value":"sha256-2xkPmyVYl0XNOe8H5cjqgVaH7wcMJfmx01LY2NQDWSs="},{"Name":"label","Value":"_content/EncryptionApp/app.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"14314"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u00222xkPmyVYl0XNOe8H5cjqgVaH7wcMJfmx01LY2NQDWSs=\u0022"},{"Name":"Last-Modified","Value":"Sat, 14 Feb 2026 05:39:55 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/EncryptionApp/app.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\app.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-2xkPmyVYl0XNOe8H5cjqgVaH7wcMJfmx01LY2NQDWSs="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"14314"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u00222xkPmyVYl0XNOe8H5cjqgVaH7wcMJfmx01LY2NQDWSs=\u0022"},{"Name":"Last-Modified","Value":"Sat, 14 Feb 2026 05:39:55 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/EncryptionApp/index.971aajowfd.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"971aajowfd"},{"Name":"integrity","Value":"sha256-lRpWTweH9\u002BNt/Y4Ejy27vzjOH6A1dvT\u002B\u002BsD3dPq/Bdk="},{"Name":"label","Value":"_content/EncryptionApp/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"6354"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022lRpWTweH9\u002BNt/Y4Ejy27vzjOH6A1dvT\u002B\u002BsD3dPq/Bdk=\u0022"},{"Name":"Last-Modified","Value":"Sat, 14 Feb 2026 04:17:51 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/EncryptionApp/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-lRpWTweH9\u002BNt/Y4Ejy27vzjOH6A1dvT\u002B\u002BsD3dPq/Bdk="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"6354"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022lRpWTweH9\u002BNt/Y4Ejy27vzjOH6A1dvT\u002B\u002BsD3dPq/Bdk=\u0022"},{"Name":"Last-Modified","Value":"Sat, 14 Feb 2026 04:17:51 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/EncryptionApp/styles.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\styles.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-yVOKay\u002BQbIYO6VGWpvf/YZYNu\u002B42biNsrhGFuOfNtS8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5599"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022yVOKay\u002BQbIYO6VGWpvf/YZYNu\u002B42biNsrhGFuOfNtS8=\u0022"},{"Name":"Last-Modified","Value":"Sat, 14 Feb 2026 05:39:55 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/EncryptionApp/styles.psod9fhhcr.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\styles.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"psod9fhhcr"},{"Name":"integrity","Value":"sha256-yVOKay\u002BQbIYO6VGWpvf/YZYNu\u002B42biNsrhGFuOfNtS8="},{"Name":"label","Value":"_content/EncryptionApp/styles.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5599"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022yVOKay\u002BQbIYO6VGWpvf/YZYNu\u002B42biNsrhGFuOfNtS8=\u0022"},{"Name":"Last-Modified","Value":"Sat, 14 Feb 2026 05:39:55 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>
